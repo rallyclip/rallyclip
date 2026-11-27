@@ -1,6 +1,8 @@
 # RallyClip
 
-RallyClip is a tennis-video editing project.
+RallyClip is an AI-powered tennis-video editing project. Users upload their match play and RallyClip does the rest: dead-time removal, automatic scoring, and clipping.
+
+RallyClip is currently web-only and in beta. Mobile and desktop apps are also in development.
 
 ## Project and issue tracking
 
