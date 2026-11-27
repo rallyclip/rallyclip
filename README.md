@@ -2,7 +2,7 @@
 
 RallyClip is an AI-powered tennis-video editing project. Users upload their match play and RallyClip does the rest: dead-time removal, automatic scoring, and clipping.
 
-RallyClip is currently web-only and in beta. Mobile and desktop apps are also in development.
+RallyClip will initially be available as macOS desktop application. Apps for other platforms quickly to follow.
 
 ## Project and issue tracking
 
