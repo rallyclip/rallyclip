@@ -6,10 +6,14 @@ RallyClip will initially be available as macOS desktop application. Apps for oth
 
 ## Project and issue tracking
 
-We use GitHub for **project management and issue tracking**. This repository is the public home for RallyClip's bug reports, feature requests, and issue discussions. It does **not** contain the application's source code.
+**Wiki** — the place for RallyClip documentation and how-to guides. Pages are coming soon.
+https://github.com/rallyclip/rallyclip/wiki
 
-- **[Issues](https://github.com/rallyclip/rallyclip/issues):** report bugs, suggest improvements, and follow individual tasks and feature discussions.
-- **GitHub Projects:** we use a private project board to organize priorities, release stages, development work, and internal planning. The board and release-stage assignments are private; public issues remain visible here.
+**Discussions** — ask questions, share feedback, and suggest or discuss feature ideas.
+https://github.com/rallyclip/rallyclip/discussions
+
+**Issues** — report reproducible bugs and track specific problems. Include what happened, what you expected, and steps to reproduce it.
+https://github.com/rallyclip/rallyclip/issues
 
 ## Share feedback
 
